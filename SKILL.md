@@ -203,17 +203,13 @@ buildInputs = with pkgs; [
 
 ## Quick Reference
 
-```
-┌─────────────────────────────────────────────┐
-│           Decision Cheat Sheet                │
-├─────────────────────────────────────────────┤
-│ Quick try → nix run nixpkgs#<pkg>         │
-│ One project → default.nix + nix-shell      │
-│ Reproducible → flake.nix + nix develop     │
-│ Pin version → Use commit hash in input     │
-│ Multi-version → List in buildInputs        │
-└─────────────────────────────────────────────┘
-```
+| Scenario | Command |
+|----------|---------|
+| Quick try | nix run nixpkgs#<pkg> |
+| One project | default.nix + nix-shell |
+| Reproducible | flake.nix + nix develop |
+| Pin version | Use commit hash in input |
+| Multi-version | List in buildInputs |
 
 ---
 
