@@ -13,6 +13,10 @@ triggers:
   - "cmake nix"
 version: 1.0.0
 source: https://github.com/NixOS/nix
+upstream_version: "2.24"  # Nix stable channel
+last_updated: "2026-02-18"
+changelog: |
+  - Initial skill for Nix C++ dependency management
 author: Skill Factory
 ---
 
